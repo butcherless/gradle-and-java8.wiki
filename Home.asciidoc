@@ -1,0 +1,24 @@
+= Welcome to the gradle-and-java8 wiki!
+
+En este proyecto se trata de profundizar en el ciclo de vida de la construcción de software. Se toma como modelo de dominio un banco ficticio. El proyecto consta de varios módulos. Se trata de minimizar el uso de herramientas y productos para la construcción de software. Los elementos más relevantes del proyecto son:
+
+* Una única herramienta para la gestión, documentación, almacenamiento del código del proyecto y servicio de Integración continua
+* El proyecto es multi-módulo
+* Se utiliza Java 8, Spring 4.3.x y Gradle 2.1.x
+* Se usan predicados para las consultas de negocio
+* Se implementan tests unitarios y de integración con un porcentaje de cobertura del 100%.
+* Se publican los servicios de negocio mediante una API REST
+
+== Requisitos
+
+Se toma como modelo de dominio un banco ficticio en el que se necesitan varias operativas.
+
+=== Operativa de clientes
+
+=== Operativa de contratos
+
+=== Operativa de oficinas
+
+
+
+
