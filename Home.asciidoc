@@ -19,6 +19,7 @@ Se toma como modelo de dominio un banco ficticio en el que se necesitan varias o
 
 === Operativa de oficinas
 
+Permite a los empleados del Banco crear las entidades necesarias para la operativa bancaria.
 
 
 
